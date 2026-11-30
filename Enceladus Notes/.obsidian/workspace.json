@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Misc Ideas/Concepting/First meet.md",
+                "file": "Character/Main Characters/Titania/About/Titania.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "First meet"
+              "title": "Titania"
             }
           }
         ]
@@ -182,40 +182,42 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "be860bebd72ee996",
   "lastOpenFiles": [
-    "Misc Ideas/Ruminations/Notes + Ideas.md",
-    "Misc Ideas/Concepting/First meet.md",
+    "Character/Main Characters/Calypso/About/Calypso.md",
+    "Character/Enemies/Star guys.md",
     "Character/Enemies/Roach dog.md",
     "Character/Enemies/Bug guy.md",
-    "Misc Ideas/Ruminations/Quotes.md",
-    "Character/Main Characters/Calypso/About/Quotes.md",
-    "Character/Main Characters/Calypso/About/Calypso.md",
     "Worldbuilding/Organizations/InterSpacial Traffic Organization (ISTO).md",
-    "Story/Chronological/1 - Intro.md",
-    "Misc Ideas/Ruminations/Untitled.md",
-    "Story/Chronological/5 - Ending.md",
     "Story/Lore/Untitled.md",
+    "Story/Chronological/5 - Ending.md",
+    "Story/Chronological/1 - Intro.md",
+    "Misc Ideas/Concepting/First meet.md",
+    "Misc Ideas/Concepting/Main Conflict.md",
+    "Worldbuilding/Planets/Saturn.md",
     "Worldbuilding/Planets/Earth.md",
-    "Character/Main Characters/Titania/About/Quotes.md",
-    "Character/Enemies/Star guys.md",
+    "Misc Ideas/Ruminations/Notes + Ideas.md",
     "Worldbuilding/Humans/Mechanical.md",
     "Worldbuilding/Humans/Divine.md",
-    "Character/Main Characters/Titania/About/Titania.md"
+    "Character/Main Characters/Titania/About/Titania.md",
+    "Character/Main Characters/Calypso/About/Quotes.md",
+    "Misc Ideas/Ruminations/Untitled.md",
+    "Untitled.pdf",
+    "Misc Ideas/Ruminations/Quotes.md",
+    "Character/Main Characters/Titania/About/Quotes.md"
   ]
 }
